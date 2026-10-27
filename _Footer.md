@@ -1,0 +1,1 @@
+[OMHP Toolkit](https://github.com/switchlove/OMHP-Toolkit) · [Install](https://raw.githubusercontent.com/switchlove/OMHP-Toolkit/main/omhp-toolkit.user.js) · [Report a bug](https://github.com/switchlove/OMHP-Toolkit/issues) · Unofficial, not affiliated with One Million HP
