@@ -3,8 +3,8 @@
 ## COLOUR and THEME
 
 - **COLOUR**: a highlight colour.
-- **THEME**: TERMINAL (the site's own colours), MIDNIGHT, PHOSPHOR, PAPER, or **CUSTOM** with a colour picker for each of the theme's colours.
-- **SHARE** copies your custom theme (and highlight colour) as a code such as `OMHP1-0b1020-121a30-dfe6f5-7f8aa6-2c3550-ffb000`, and **USE CODE** applies one.
+- **THEME**: TERMINAL (the site's own colours), MIDNIGHT, PHOSPHOR, PAPER, or **CUSTOM** with a colour picker for each of the theme's colours. Each theme also has a colour for the background mist (CUSTOM's is **MIST**), used when [MIST](#background-and-mist) is set to THEME.
+- **SHARE** copies your custom theme (and highlight colour, and mist colour) as a code such as `OMHP1-0b1020-121a30-dfe6f5-7f8aa6-2c3550-ffb000-6a7fb4`, and **USE CODE** applies one. Codes from before the mist colour still work.
 
 ## FEATURES
 
@@ -41,9 +41,30 @@ The lowest rarity that gets a notification. Click to step through the rarities.
 
 Which alerts play a sound; see [Alerts](Alerts#sounds).
 
+## BACKGROUND and MIST
+
+The site's **[FX]** LOW turns all its effects down at once. These rows set the background mist on its own, and apply straight away:
+
+- **BACKGROUND**:
+  - **LIVE**: the site's moving mist.
+  - **STILL**: the mist stands still. It's drawn again when the picture would change (the boss's phase or colour, your theme or highlight colour, the window's size), so it costs next to nothing.
+  - **OFF**: no mist at all. It isn't drawn either, which saves the most work on slower computers.
+- **MIST**, its colour:
+  - **SITE**: the site's own colours, amber and then red in the later phases, or the boss's own colour.
+  - **THEME**: the [theme's](#colour-and-theme) mist colour.
+  - **HIGHLIGHT**: your highlight colour.
+- **MIST**, its strength: **FAINT**, **NORMAL** (the site's) or **BRIGHT**.
+
+## EFFECTS
+
+Parts of the site's effects to switch off on their own, straight away:
+
+- **NO SCANLINES**: no CRT scanlines and dark corners over the page.
+- **NO DAMAGE NUMBERS**: no floating hit numbers over the boss. Loot and other callouts still show.
+
 ## KEYS
 
-A reminder of the [Alt shortcuts](Shortcuts-and-Filters#shortcuts).
+A reminder of the [shortcuts](Shortcuts-and-Filters#shortcuts).
 
 ## ADD-ONS
 
@@ -64,7 +85,11 @@ Switching layouts reloads the page.
 
 ## STORAGE
 
-How much the toolkit keeps in your browser. **CLEAN UP** keeps only the last 5 boss graphs and 50 loot lines. See [Saved Data](Saved-Data).
+How much the toolkit keeps in your browser. **CLEAN UP** keeps only the last 5 boss graphs and 50 loot lines. **DROP N OTHER ACCOUNTS** (shown when other accounts have played in this browser) deletes their saved stats. See [Saved Data](Saved-Data).
+
+## PERF
+
+Which features take the most time, as milliseconds per minute over the last 5 minutes, plus the slowest single run. A few ms is nothing; hundreds means that feature is slowing the page, and switching it off under FEATURES should help. **[RESET]** starts counting again.
 
 ## HELP
 

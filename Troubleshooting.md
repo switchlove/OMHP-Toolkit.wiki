@@ -19,7 +19,11 @@ Only one tab records the HP history and loot; the others follow it. A tab that h
 - **[TOOLKIT]** → **LAYOUT** → **DEFAULT** resets the layout (stats and settings stay).
 - **[RESET]** in SESSION and LOOT starts today's counts over.
 
+## The page feels slow
+
+Open **[TOOLKIT]** → **PERF**. It lists the features taking the most time; switch the top one off under **FEATURES** (it applies on reload) and see if that helps. Tell us which one it was in a bug report.
+
 ## Reporting a bug
 
-1. Open **[TOOLKIT]** → **HELP** → **COPY DEBUG**. It copies the toolkit's version, the site's version, your browser, which features are off and what couldn't start. It has no stats or names in it.
+1. Open **[TOOLKIT]** → **HELP** → **COPY DEBUG**. It copies the toolkit's version, the site's version, your browser, which features are off, what couldn't start and how long each feature takes (PERF). It has no stats or names in it.
 2. [Open an issue](https://github.com/switchlove/OMHP-Toolkit/issues) and paste it in, with what you did and what you expected.

@@ -14,7 +14,7 @@ Turn it off with **TAB TITLE** in FEATURES.
 
 Off until you turn it on in FEATURES (your browser will ask for permission). Desktop notifications arrive only while the tab is in the background, for:
 
-- full attacks,
+- full attacks (skipped while the site's own [FULL ALERT] is on, since it sends one too),
 - a boss going down, or a new one arriving,
 - FOG starting or ending,
 - new messages,

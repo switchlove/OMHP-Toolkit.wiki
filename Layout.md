@@ -14,6 +14,8 @@ The left column holds the **ATTACKS**, **CHAT**, **MESSAGES**, **LOOT** and **BO
 - pops out into a floating window with **⧉**,
 - resizes by dragging its bottom edge (double-click the edge to reset).
 
+CHAT stays in its section: the site's own [ POP OUT ] is hidden there (use **⧉** instead), and a chat the site had popped out comes back.
+
 ATTACKS and CHAT also have **FILTER** (see [Shortcuts and Filters](Shortcuts-and-Filters)). LOOT is described under [Fight](Fight#loot), BOSSES under [Boss](Boss#bosses).
 
 ## Right column
@@ -27,6 +29,10 @@ ATTACKS and CHAT also have **FILTER** (see [Shortcuts and Filters](Shortcuts-and
 - [PIN] and [POP OUT] sit at the right of the tab bar's first line.
 - BAG's loot-box cards are smaller, so more fit across the right column, and they're in the same order as SHOP (**BOX ORDER** in FEATURES).
 - CLAN's MEMBERS list folds away with **[-]** / **[+]** on its heading, and stays folded until you open it again.
+- TICKETS gets two buttons in its filter row. Both work with the site's own filters and search, and stay on until you click them again:
+  - **[ HIDE VOTED ]** hides the tickets you've +1'd or -1'd, so what's left is still waiting for your vote.
+  - **[ HIDE CLOSED ]** hides the COMPLETED and SKIPPED ones.
+- ACHIEVEMENTS gets **[ RAREST ]** and **[ MOST HAVE IT ]** after its filters. They sort the list by how many players have each achievement, with your pinned ones still on top. Click the lit one again to go back to the site's order.
 - RANKS (every 30 seconds) and HISTORY (every minute) reload while they're on screen (open, pinned or popped out), instead of only when you open the tab.
 
 ## Floating windows

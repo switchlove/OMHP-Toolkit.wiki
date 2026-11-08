@@ -38,7 +38,7 @@ Breaking one flashes it in SESSION with NEW RECORD.
 ## FULL IN and IDLE
 
 - **FULL IN**: under the site's next-attack timer, the time until every attack slot has refilled.
-- **IDLE**: adds up how long today your attacks sat full, recharging nothing. Earlier days show in [DAYS].
+- **IDLE**: adds up how long today your attacks sat full, recharging nothing. While they're full, the site's timer says ATTACKS FULL and IDLE shows under it. Earlier days show in [DAYS].
 
 ## LOOT
 
