@@ -10,6 +10,10 @@ The browser tab's title shows the boss's HP and kill estimate after the site's a
 
 Turn it off with **TAB TITLE** in FEATURES.
 
+## Tab lights
+
+New polls, boss ballots and tickets light up their tabs in the flat tab bar; see [Layout](Layout#tab-lights).
+
 ## NOTIFY
 
 Off until you turn it on in FEATURES (your browser will ask for permission). Desktop notifications arrive only while the tab is in the background, for:
@@ -19,7 +23,6 @@ Off until you turn it on in FEATURES (your browser will ask for permission). Des
 - FOG starting or ending,
 - new messages,
 - chat lines that mention you,
-- [AUCTION WATCH](Shortcuts-and-Filters#auction-watch) matches,
 - a DAILY reward that's been waiting 30 minutes (once a day),
 - loot from a rarity you pick: **LOOT ALERT** in [TOOLKIT], LEGENDARY or better by default.
 
@@ -28,7 +31,6 @@ Off until you turn it on in FEATURES (your browser will ask for permission). Des
 **SOUNDS** in [TOOLKIT] plays one of the site's own sounds for:
 
 - **NEW BOSS**: a new boss arriving,
-- **MENTION**: a chat line that mentions you,
-- **AUCTION MATCH**: an AUCTION WATCH match.
+- **MENTION**: a chat line that mentions you.
 
 They only play while the site's own sound is on ([SND:ON]). The site already has its own sounds for loot, world events and full attacks.

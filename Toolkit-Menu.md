@@ -19,7 +19,7 @@ Switch parts of the toolkit on or off. Changes apply after a reload.
 | FULL IN | [FULL IN and IDLE](Fight#full-in-and-idle) |
 | LOOT | The [LOOT](Fight#loot) section |
 | CLOCK | The clock and DAILY in the top bar |
-| FLAT TABS | The [flat tab bar](Layout#right-column) |
+| FLAT TABS | The [flat tab bar](Layout#flat-tab-bar), its HELP ▸ menu and [tab lights](Layout#tab-lights) |
 | NAME | Your badges and name on the account button |
 | TAB TITLE | The [tab title](Alerts#tab-title) |
 | BOSS LOG | The [BOSSES](Boss#bosses) section |
@@ -29,13 +29,12 @@ Switch parts of the toolkit on or off. Changes apply after a reload.
 | STATS THEME | [STATS THEME](Shortcuts-and-Filters#stats-theme) |
 | BOX ORDER | BAG's boxes in SHOP's order |
 | HOVER CARDS | [HOVER CARDS](Shortcuts-and-Filters#hover-cards) |
-| AUCTION WATCH | [AUCTION WATCH](Shortcuts-and-Filters#auction-watch) |
 | CHAT+ | [CHAT+](Shortcuts-and-Filters#chat) |
 | NOTIFY | [Desktop notifications](Alerts#notify) (off by default) |
 
 ## LOOT ALERT
 
-The lowest rarity that gets a notification. Click to step through the rarities.
+The lowest rarity that gets a notification. Click to step through the rarities: COMMON, RARE, EPIC, LEGENDARY, GODLY and BOSS UNIQUE (Season 2's).
 
 ## SOUNDS
 

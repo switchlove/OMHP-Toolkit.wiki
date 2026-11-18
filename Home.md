@@ -9,11 +9,11 @@
 
 ## Features
 
-- [Layout](Layout): the three columns, the left-column sections, pinned panels, pop-out windows and the flat tab bar.
+- [Layout](Layout): the three columns, the left-column sections, pinned panels, pop-out windows, the flat tab bar, tab lights and POLLS filters.
 - [Boss](Boss): the HP graph, the kill estimate, world events and the BOSSES log.
 - [Fight](Fight): YOUR SHARE, SESSION, RECORDS, FULL IN and the LOOT log.
-- [Shortcuts and Filters](Shortcuts-and-Filters): Alt shortcuts, FILTER, COMPACT, AUCTION WATCH, CHAT+, HOVER CARDS and STATS THEME.
-- [Alerts](Alerts): the tab title, desktop notifications and sounds.
+- [Shortcuts and Filters](Shortcuts-and-Filters): Alt shortcuts, FILTER, COMPACT, CHAT+, HOVER CARDS and STATS THEME.
+- [Alerts](Alerts): the tab title, tab lights, desktop notifications and sounds.
 - [Toolkit Menu](Toolkit-Menu): everything in **[TOOLKIT]** and the rest of the top bar.
 
 ## More

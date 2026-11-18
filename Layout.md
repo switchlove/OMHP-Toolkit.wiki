@@ -20,20 +20,47 @@ ATTACKS and CHAT also have **FILTER** (see [Shortcuts and Filters](Shortcuts-and
 
 ## Right column
 
-- A flat tab bar: every unlocked tab is a button, with short labels and no dropdowns (**FLAT TABS** in FEATURES). For example, AUCTION HOUSE shows as AUCTION and DESIGN A BOSS as DESIGN.
+- The [flat tab bar](#flat-tab-bar) (below).
 - **[PIN]** keeps the open panel above the others. Pin up to three, stacked, each with:
   - its own **[UNPIN]**,
   - a line under it you can drag to resize it (double-click to reset),
-  - **[_]** to fold it down to its name (remembered), so the others get its room.
+  - **[_]** to fold it down to its name (remembered), so the others get its room. Click the name or **[+]** to open it again.
+- A folded pin keeps updating, and its name lights up when something changes. It clears when you open the pin again.
+  - TICKETS, POLLS and VOTE show **· N NEW** for new tickets, polls or ballots. They count only what's in your view, so the site's own HIDE toggles in TICKETS apply.
+  - They show **· UPDATED** when a ticket changes status, a poll ends or a ballot moves to YOUR VOTES.
+  - Other panels show **· UPDATED** when new text appears in them. Changing numbers and times don't count.
 - **[POP OUT]** opens the open panel in a floating window.
 - [PIN] and [POP OUT] sit at the right of the tab bar's first line.
 - BAG's loot-box cards are smaller, so more fit across the right column, and they're in the same order as SHOP (**BOX ORDER** in FEATURES).
 - CLAN's MEMBERS list folds away with **[-]** / **[+]** on its heading, and stays folded until you open it again.
-- TICKETS gets two buttons in its filter row. Both work with the site's own filters and search, and stay on until you click them again:
-  - **[ HIDE VOTED ]** hides the tickets you've +1'd or -1'd, so what's left is still waiting for your vote.
-  - **[ HIDE CLOSED ]** hides the COMPLETED and SKIPPED ones.
-- ACHIEVEMENTS gets **[ RAREST ]** and **[ MOST HAVE IT ]** after its filters. They sort the list by how many players have each achievement, with your pinned ones still on top. Click the lit one again to go back to the site's order.
+- In DESIGN (the ASCII BOSS FORGE), YOUR SUBMISSIONS and YOUR BOSSES fold the same way, each with **[-]** / **[+]** on its heading.
 - RANKS (every 30 seconds) and HISTORY (every minute) reload while they're on screen (open, pinned or popped out), instead of only when you open the tab.
+- POLLS gets HIDE and SORT rows, like TICKETS has (see [POLLS](#polls) below). The rows in both panels line up on the left, one under the other.
+
+### Flat tab bar
+
+With **FLAT TABS** in FEATURES on, the right column's menus open out into one bar. Each section of the site's menu (WORLD, YOU, LEADERBOARD, GAME) is a line of buttons, so every unlocked tab is one click away.
+
+- Long names are shortened: ACHIEVEMENTS shows as ACHIEVE, HALL OF FAME as FAME, CHANGELOG as CHANGES, THE DIG as DIG, SPREAD THE WORD as SHARE, DESIGN A BOSS as DESIGN and VOTE ON BOSSES as VOTE.
+- COMMUNITY's tabs join the GAME line.
+- **HELP ▸** stays a dropdown at the end of the GAME line. It holds the site's help pages, RARITIES and ODDS, and the outside links: DISCORD, WIKI, PRIVACY, TERMS and BUY ME A COFFEE. CHANGES sits on the line itself. The list closes when you pick something, click elsewhere or press Esc.
+- A section with nothing unlocked stays hidden, and a running event's countdown (THE DIG's, for example) sits in the line next to its tab.
+
+### Tab lights
+
+A tab with something new in it shows in your highlight colour, in bold, until you open it. That covers CHANGES, ACHIEVE (achievements to claim) and:
+
+- **POLLS** and **VOTE**: new polls and boss ballots. The site only checks for these when the page opens, so the toolkit checks again every 3 minutes while the page is on screen (not while that panel is open, so it isn't redrawn under you).
+- **TICKETS**: shows a count, such as **[ TICKETS 2 ]**. It adds up other players' features whose YES / NO vote is running and that you haven't voted on, and their issues filed since you last had TICKETS open. A ticket you vote on drops out of the count a moment later.
+
+With the site's own pings switched off (GAME → SETTINGS), the tabs don't light up either.
+
+### POLLS
+
+POLLS gets two rows of buttons under its heading. Both are remembered.
+
+- **HIDE**: **ENDED** (polls that passed or failed), **VOTED**, **SKIPPED** (the ones you hid with the site's [ SKIP ]) and **FROM TICKETS** (polls that came from a player's ticket). Each shows how many polls it covers. ENDED is on to start with. If everything is hidden, the panel says so.
+- **SORT**: **NEWEST** (the site's order, and the default), **ENDING SOON** (open polls ending soonest first, then the ended ones) or **MOST VOTES**. The site only shows a poll's vote count once you've voted or skipped it, or it has ended, so open polls you haven't voted on go last.
 
 ## Floating windows
 

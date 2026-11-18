@@ -14,7 +14,7 @@ SESSION has its own box under FIGHT. It shows, for today:
 | BEST HIT | Your biggest hit |
 | AVG HIT | Average hit; hover for the spread of your last 200 hits (smallest, median, 9 in 10, biggest) |
 | CRIT | Crit rate |
-| SHARDS | Shards earned (and spent) |
+| SHARDS | Shards earned (and spent, PRESTIGE included) |
 | SHARDS/HR | Shards earned per hour of play |
 | PLAYED | Time with the game open |
 | THIS BOSS | Your damage on the current boss; hover for it split by phase |
@@ -25,7 +25,7 @@ It carries over when you reload and starts again at midnight or when you click *
 
 ## RECORDS
 
-**[RECORDS]** in SESSION lists your all-time bests:
+**[RECORDS]** in SESSION lists your bests this season:
 
 - biggest hit,
 - best day,
@@ -34,6 +34,8 @@ It carries over when you reload and starts again at midnight or when you click *
 - how many days in a row you've played (and your best streak).
 
 Breaking one flashes it in SESSION with NEW RECORD.
+
+Each season of the game starts its bests over. Season 2 began on 13 November 2026 with a server reset, so records from before then are listed under **SEASON 1** below this season's, with your best streak. They stay there and can't be broken.
 
 ## FULL IN and IDLE
 
@@ -48,4 +50,4 @@ Like SESSION, it carries over when you reload and has its own **[RESET]**.
 
 ### CHESTS
 
-**[CHESTS]** shows what your box openings gave, per box, next to the site's stated odds. It counts single opens; OPEN ALL only reports how many boxes were opened, not what came out.
+**[CHESTS]** shows what your box openings gave, per box, next to the site's stated odds. It counts single opens; OPEN ALL only reports how many boxes were opened, not what came out. A reward the odds give as a range (5–20 SHARDS, +2–3 BONUS ATTACKS) counts every amount in that range together.

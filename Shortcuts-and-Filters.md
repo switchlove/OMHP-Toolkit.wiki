@@ -6,9 +6,8 @@
 | **Alt+P** | Pins or unpins the open panel |
 | **Alt+O** | Pops the open panel out |
 | **Alt+T** | Opens [TOOLKIT] |
-| **Esc** | Leaves the text box you're typing in (CHAT, MESSAGES…), so the site's keys attack again |
 
-The Alt shortcuts are matched by the physical key, so they work on any keyboard layout, and they don't fire while you're typing in a box. If the chat's emote or name picker is open, the first Esc closes it. The site's own keys (attack, U, S, 1–3) are untouched. Turn them off with **SHORTCUTS** in FEATURES.
+The Alt shortcuts are matched by the physical key, so they work on any keyboard layout, and they don't fire while you're typing in a box. The site's own keys (attack, U, S, 1–3, and Esc to leave a text box) are untouched. Turn them off with **SHORTCUTS** in FEATURES.
 
 ## FILTER
 
@@ -22,15 +21,6 @@ Separate words with commas. The same filters apply to both ATTACKS and CHAT.
 ## COMPACT
 
 Off by default (turn it on in FEATURES): tighter lines and spacing everywhere.
-
-## AUCTION WATCH
-
-Above the auction house, **[+ THIS SEARCH]** saves the search you last ran there with a top price (up to five watches).
-
-- Every minute (every 3 while the tab is in the background) the toolkit checks each watch for new listings.
-- A new listing at or under your price shows in the list there, lights up the AUCTION tab and sends a [notification](Alerts#notify) (and a [sound](Alerts#sounds), if you've turned it on).
-- Listings already up when you add a watch don't count.
-- **×** stops a watch, **[CLEAR]** empties the list.
 
 ## CHAT+
 
