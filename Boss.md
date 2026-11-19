@@ -3,7 +3,7 @@
 An ASCII HP graph next to the boss art covers the boss's whole life since you first saw it, and is kept across reloads.
 
 - Hover anywhere on it to see the time, HP, phase, players online, your damage and any world event at that moment.
-- Click an entry in the legend under it to hide or show that part (fill, heals, phases, online, your damage, fog, events, kill estimate).
+- Click an entry in the legend under it to hide or show that part (fill, heals, phases, online, your damage, fog, events, kill estimate). Heals, online, your damage, fog and events are only listed once the graph has some.
 - **[ALL] [1H] [15M]** zoom in on the recent part of a long fight.
 - **[REPLAY]** plays the boss's history back from the start over 10 seconds (**[STOP]** ends it).
 - **[VS LAST]** draws the previous boss's fight faintly over this one, lined up from its start, to see if this one is going faster.

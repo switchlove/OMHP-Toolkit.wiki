@@ -20,7 +20,7 @@ Switch parts of the toolkit on or off. Changes apply after a reload.
 | LOOT | The [LOOT](Fight#loot) section |
 | CLOCK | The clock and DAILY in the top bar |
 | FLAT TABS | The [flat tab bar](Layout#flat-tab-bar), its HELP ▸ menu and [tab lights](Layout#tab-lights) |
-| NAME | Your badges and name on the account button |
+| NAME | Your badges, PRESTIGE stars and name on the account button |
 | TAB TITLE | The [tab title](Alerts#tab-title) |
 | BOSS LOG | The [BOSSES](Boss#bosses) section |
 | SHORTCUTS | The [Alt shortcuts](Shortcuts-and-Filters#shortcuts) |
@@ -102,5 +102,5 @@ Colours, themes, filters and graph settings changed in one tab apply in your oth
 
 - Local time, and how long the page has been open.
 - How long until the next **DAILY** reward, or **DAILY READY** while today's is waiting (with NOTIFY on, you get one reminder a day after it's waited 30 minutes).
-- The account button shows your badges and name instead of [LOGIN].
+- The account button shows your badges and name (between your PRESTIGE stars, if you have any) instead of [LOGIN].
 - A warning such as **⚠ 2 OFF** if parts of the toolkit couldn't start; see [Troubleshooting](Troubleshooting#-n-off).

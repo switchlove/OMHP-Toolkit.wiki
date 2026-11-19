@@ -34,6 +34,8 @@ ATTACKS and CHAT also have **FILTER** (see [Shortcuts and Filters](Shortcuts-and
 - BAG's loot-box cards are smaller, so more fit across the right column, and they're in the same order as SHOP (**BOX ORDER** in FEATURES).
 - CLAN's MEMBERS list folds away with **[-]** / **[+]** on its heading, and stays folded until you open it again.
 - In DESIGN (the ASCII BOSS FORGE), YOUR SUBMISSIONS and YOUR BOSSES fold the same way, each with **[-]** / **[+]** on its heading.
+- Also in DESIGN, a **LINES** slider next to the site's **[ GRID ]** sets how strong the drawing grid's lines are, from gone to strong, and is remembered. Clicking [ GRID ] (or double-clicking the slider) goes back to the site's own faint or bright grid.
+- PROFILE's and INVENTORY's LEVEL rows add how far you are through the current level after the XP, e.g. `29 (1,349,994 / 1,417,683 XP) 54.6%`. It's counted from where the level started, like INVENTORY's bar, and rounded down.
 - RANKS (every 30 seconds) and HISTORY (every minute) reload while they're on screen (open, pinned or popped out), instead of only when you open the tab.
 - POLLS gets HIDE and SORT rows, like TICKETS has (see [POLLS](#polls) below). The rows in both panels line up on the left, one under the other.
 
@@ -41,19 +43,19 @@ ATTACKS and CHAT also have **FILTER** (see [Shortcuts and Filters](Shortcuts-and
 
 With **FLAT TABS** in FEATURES on, the right column's menus open out into one bar. Each section of the site's menu (WORLD, YOU, LEADERBOARD, GAME) is a line of buttons, so every unlocked tab is one click away.
 
-- Long names are shortened: ACHIEVEMENTS shows as ACHIEVE, HALL OF FAME as FAME, CHANGELOG as CHANGES, THE DIG as DIG, SPREAD THE WORD as SHARE, DESIGN A BOSS as DESIGN and VOTE ON BOSSES as VOTE.
+- Long names are shortened: ACHIEVEMENTS shows as ACHIEVE, HALL OF FAME as FAME, CHANGELOG as CHANGES, THE DIG as DIG, SPREAD THE WORD as SHARE, ANNOUNCEMENTS as NEWS, DESIGN A BOSS as DESIGN, VOTE ON BOSSES as VOTE and CREATE EMOTES as EMOTES.
 - COMMUNITY's tabs join the GAME line.
 - **HELP ▸** stays a dropdown at the end of the GAME line. It holds the site's help pages, RARITIES and ODDS, and the outside links: DISCORD, WIKI, PRIVACY, TERMS and BUY ME A COFFEE. CHANGES sits on the line itself. The list closes when you pick something, click elsewhere or press Esc.
 - A section with nothing unlocked stays hidden, and a running event's countdown (THE DIG's, for example) sits in the line next to its tab.
 
 ### Tab lights
 
-A tab with something new in it shows in your highlight colour, in bold, until you open it. That covers CHANGES, ACHIEVE (achievements to claim) and:
+A tab with something new in it shows in your highlight colour, in bold, until you open it. If you've picked a ping colour in the site's GAME → SETTINGS (anything but the default grey), it uses that instead. An unread NEWS post flashes rainbow, as the site does it. That covers CHANGES, ACHIEVE (achievements to claim) and:
 
 - **POLLS** and **VOTE**: new polls and boss ballots. The site only checks for these when the page opens, so the toolkit checks again every 3 minutes while the page is on screen (not while that panel is open, so it isn't redrawn under you).
 - **TICKETS**: shows a count, such as **[ TICKETS 2 ]**. It adds up other players' features whose YES / NO vote is running and that you haven't voted on, and their issues filed since you last had TICKETS open. A ticket you vote on drops out of the count a moment later.
 
-With the site's own pings switched off (GAME → SETTINGS), the tabs don't light up either.
+With the site's own pings switched off (GAME → SETTINGS), the tabs are dimmed instead of lit.
 
 ### POLLS
 
