@@ -32,4 +32,4 @@ The toolkit changes how the page looks on your own screen and reads data the pag
 - RANKS and HISTORY, repeated while those panels are on screen,
 - the boss's board for HOVER CARDS (at most every 30 seconds),
 - the DAILY reward's timer,
-- POLLS, VOTE ON BOSSES and TICKETS, checked every 3 minutes while the page is on screen so their tabs can [light up](Layout#tab-lights).
+- POLLS and VOTE ON BOSSES, checked every 3 minutes while the page is on screen so their tabs can [light up](Layout#tab-lights).

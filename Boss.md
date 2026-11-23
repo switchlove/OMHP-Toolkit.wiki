@@ -40,6 +40,8 @@ Under the HP: HP/min, everyone's DMG/min, HP healed and an estimated kill time f
 
 World events (MERCHANT, STASH, HUNT...) run along the graph's bottom row as `=` marks starting with the event's first letter; hover one for its name. While an event is running, its name and time left lead the ETA line and the [tab title](Alerts#tab-title).
 
+PICK THE BOSS (the vote for the next boss after a kill) runs on a dead boss, so it isn't counted as that boss's event. The winner's modifier (x2 HEALTH, NO CRITS...) shows next to its name in BOSSES instead, and pop-out windows drop under the vote screen while it's up.
+
 ## FOG
 
 During the FOG event the site shows fake HP on screen. The toolkit uses the site's real data instead and never records the fake HP: the graph shades the FOG period with `~`, and the ETA line shows `FOG · ESTIMATE PAUSED`.
@@ -51,7 +53,7 @@ The **BOSSES** section in the left column logs every boss you've seen (the last 
 - how long it lasted while you watched, and whether you saw it die (KILLED) or not (LEFT),
 - your damage and share,
 - the most players online (PEAK) and HP healed,
-- which world events it had,
+- which world events it had, and its PICK THE BOSS modifier if it had one (`#212 NAME [ x2 HEALTH ]`),
 - on hover: when you watched it and your damage, hits and time in each phase.
 
 **[GRAPH]** opens a boss's HP graph in a window you can move, resize, zoom and replay. Graphs are kept for the last 20 bosses.

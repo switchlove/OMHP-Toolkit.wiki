@@ -12,7 +12,7 @@ Turn it off with **TAB TITLE** in FEATURES.
 
 ## Tab lights
 
-New polls, boss ballots and tickets light up their tabs in the flat tab bar; see [Layout](Layout#tab-lights).
+New polls, boss ballots and tickets (the site's stars) light up their tabs in the flat tab bar; see [Layout](Layout#tab-lights).
 
 ## NOTIFY
 
